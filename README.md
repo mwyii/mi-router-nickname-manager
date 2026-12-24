@@ -15,3 +15,6 @@
 3. 填写路由器网页后台的管理密码（不是小米账号密码），点「测试连接并保存」。
 4. 进入设备列表后：点每行「编辑」→ 输入备注名 → 点「暂存修改」；
    可连续改多台，最后点右上角「一键保存 (N)」一次性写入路由器，成功后列表自动刷新。
+
+<img width="1250" height="365" alt="image" src="https://github.com/user-attachments/assets/3e7e1162-6c35-4c30-8997-9b0b970dae02" />
+<img width="423" height="393" alt="image" src="https://github.com/user-attachments/assets/c41359a9-0e5d-4307-814f-283bdb1c7324" />
